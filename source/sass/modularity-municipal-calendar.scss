@@ -16,7 +16,8 @@
   }
 
   .c-municipal-event-card__meta {
-    margin: 0;
+    // Replaces the spacing the card paragraph slot used to leave around this list.
+    margin: var(--c-card--content-gap) 0 var(--c-card--inset-padding-y);
     padding: 0;
     list-style: none;
   }
@@ -73,4 +74,17 @@
   span {
     flex: 1;
   }
+}
+
+// Kommunkalender pager. Pären, matching the beige filter.
+// Unlayered so these tokens win over the theme-layer defaults.
+.post-type-archive-municipal_event {
+  --pagination-button-background: var(--color-paren-light-4);
+  --pagination-button-text: var(--color-paren-dark-3);
+  --pagination-button-disabled-background: var(--color-paren-light-4);
+  --pagination-button-disabled-text: var(--color-paren-light-3);
+  --pagination-button-prevnext-background: var(--color-paren-light-3);
+  --pagination-button-prevnext-text: var(--color-paren-dark-3);
+  --pagination-button-active-background: var(--color-paren-dark-3);
+  --pagination-button-active-text: var(--color-paren-light-4);
 }
